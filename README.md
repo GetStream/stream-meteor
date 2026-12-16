@@ -1,3 +1,5 @@
+> **`stream-meteor` is no longer maintained and is archived.** It was the Feeds v2 integration for Meteor. New projects should use Feeds v3 with [`stream-node`](https://github.com/GetStream/stream-node) on the server and [`stream-feeds-js`](https://github.com/GetStream/stream-feeds-js) in the client. See the [Feeds v3 docs](https://getstream.io/activity-feeds/docs/javascript/) and the [v2 to v3 migration guide](https://getstream.io/activity-feeds/docs/node/v2-to-v3-migration/).
+
 [![Build Status](https://travis-ci.org/GetStream/stream-meteor.svg)](https://travis-ci.org/GetStream/stream-meteor)
 
 [stream-meteor](https://github.com/GetStream/stream-meteor) is a Meteor client for [Stream](https://getstream.io/).
